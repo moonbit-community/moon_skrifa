@@ -190,7 +190,7 @@ pub(all) enum Brush {
     (Double, Double),
     Double,
     Array[ColorStop],
-    Extend
+    Extend,
   )
   SweepGradient((Double, Double), Double, Double, Array[ColorStop], Extend)
 }
