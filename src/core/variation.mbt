@@ -124,9 +124,9 @@ priv struct AxisRecord {
 }
 
 ///|
-pub struct Axis {
-  priv index : Int32
-  priv record : AxisRecord
+struct Axis {
+  index : Int32
+  record : AxisRecord
 }
 
 ///|
@@ -267,10 +267,10 @@ priv struct InstanceRecord {
 }
 
 ///|
-pub struct AxisCollection {
-  priv axes : Array[AxisRecord]
-  priv instances : Array[InstanceRecord]
-  priv avar : AvarData?
+struct AxisCollection {
+  axes : Array[AxisRecord]
+  instances : Array[InstanceRecord]
+  avar : AvarData?
 }
 
 ///|
@@ -438,9 +438,9 @@ pub fn AxisCollection::location(
 }
 
 ///|
-pub struct NamedInstance {
-  priv axes : AxisCollection
-  priv record : InstanceRecord
+struct NamedInstance {
+  axes : AxisCollection
+  record : InstanceRecord
 }
 
 ///|
@@ -493,8 +493,8 @@ pub fn NamedInstance::location(self : NamedInstance) -> Location {
 }
 
 ///|
-pub struct NamedInstanceCollection {
-  priv axes : AxisCollection
+struct NamedInstanceCollection {
+  axes : AxisCollection
 }
 
 ///|

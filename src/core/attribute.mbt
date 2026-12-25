@@ -97,8 +97,8 @@ pub fn Attributes::weight(self : Attributes) -> Weight {
 }
 
 ///|
-pub struct Stretch {
-  priv ratio : Double
+struct Stretch {
+  ratio : Double
 }
 
 ///|
@@ -189,8 +189,8 @@ pub(all) enum Style {
 }
 
 ///|
-pub struct Weight {
-  priv value : Double
+struct Weight {
+  value : Double
 }
 
 ///|

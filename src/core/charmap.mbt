@@ -189,11 +189,11 @@ fn CodepointSubtable::map_impl(
 }
 
 ///|
-pub struct Charmap {
-  priv cmap : BytesView?
-  priv codepoint_subtable : CodepointSubtable?
-  priv variant_off : Int32?
-  priv cmap12_limits : CmapIterLimits
+struct Charmap {
+  cmap : BytesView?
+  codepoint_subtable : CodepointSubtable?
+  variant_off : Int32?
+  cmap12_limits : CmapIterLimits
 }
 
 ///|
@@ -303,11 +303,11 @@ pub fn FontRef::charmap(self : FontRef) -> Charmap {
 }
 
 ///|
-pub struct MappingIndex {
-  priv codepoint_index : Int32?
-  priv codepoint_is_symbol : Bool
-  priv variant_index : Int32?
-  priv cmap12_limits : CmapIterLimits
+struct MappingIndex {
+  codepoint_index : Int32?
+  codepoint_is_symbol : Bool
+  variant_index : Int32?
+  cmap12_limits : CmapIterLimits
 }
 
 ///|

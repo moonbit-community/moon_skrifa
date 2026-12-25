@@ -16,8 +16,8 @@
 /// Basic representation of an in-memory font resource.
 ///
 /// Ported from `fontations/skrifa/src/font.rs` (Apache-2.0 OR MIT).
-pub struct GlyphId {
-  priv value : UInt16
+struct GlyphId {
+  value : UInt16
 }
 
 ///|
@@ -291,7 +291,7 @@ pub fn FontRef::table_tag(self : FontRef, tag : Tag) -> BytesView? {
 }
 
 ///|
-pub extend GlyphId with Compare::{op_lt, op_le, op_ge, compare, op_gt}
+pub extend GlyphId with Compare::{lt, le, ge, compare, gt}
 
 ///|
 pub extend GlyphId with Debug::{to_repr}

@@ -73,10 +73,10 @@ pub(all) enum ColorGlyphFormat {
 }
 
 ///|
-pub struct ColorGlyph {
-  priv collection : ColorGlyphCollection
-  priv glyph_id : GlyphId
-  priv format : ColorGlyphFormat
+struct ColorGlyph {
+  collection : ColorGlyphCollection
+  glyph_id : GlyphId
+  format : ColorGlyphFormat
 }
 
 ///|
@@ -122,19 +122,19 @@ pub fn[P : ColorPainter] ColorGlyph::paint(
 }
 
 ///|
-pub struct ColorGlyphCollection {
-  priv font : FontRef?
-  priv colr : BytesView?
-  priv version : Int32
-  priv base_off : Int32
-  priv layer_off : Int32
-  priv num_base : Int32
-  priv num_layers : Int32
-  priv _v1_base_glyph_list_off : Int32?
-  priv _v1_layer_list_off : Int32?
-  priv _v1_clip_list_off : Int32?
-  priv _v1_var_index_map_off : Int32?
-  priv _v1_item_variation_store_off : Int32?
+struct ColorGlyphCollection {
+  font : FontRef?
+  colr : BytesView?
+  version : Int32
+  base_off : Int32
+  layer_off : Int32
+  num_base : Int32
+  num_layers : Int32
+  _v1_base_glyph_list_off : Int32?
+  _v1_layer_list_off : Int32?
+  _v1_clip_list_off : Int32?
+  _v1_var_index_map_off : Int32?
+  _v1_item_variation_store_off : Int32?
 }
 
 ///|

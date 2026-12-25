@@ -78,9 +78,9 @@ pub impl OutlinePen for Array[PathElement] with fn close(out) {
 
 ///|
 /// Pen that generates SVG style path data.
-pub struct SvgPen {
-  priv mut s : String
-  priv precision : Int32?
+struct SvgPen {
+  mut s : String
+  precision : Int32?
 }
 
 ///|
@@ -226,8 +226,8 @@ pub impl OutlinePen for SvgPen with fn close(pen) {
 
 ///|
 /// Pen that drops all drawing output.
-pub struct NullPen {
-  priv _unit : Unit
+struct NullPen {
+  _unit : Unit
 }
 
 ///|

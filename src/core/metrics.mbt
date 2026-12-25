@@ -141,10 +141,10 @@ fn metrics_read_u24_be(view : BytesView, offset : Int32) -> Int32? {
 }
 
 ///|
-pub struct HmtxMetrics {
-  priv num_glyphs : Int32
-  priv num_hmetrics : Int32
-  priv hmtx : BytesView
+struct HmtxMetrics {
+  num_glyphs : Int32
+  num_hmetrics : Int32
+  hmtx : BytesView
 }
 
 ///|
@@ -536,31 +536,31 @@ pub fn FontRef::font_metrics_at(
 /// - base metrics from `hmtx`
 /// - variation deltas from `HVAR`
 /// - glyph-variation phantom-point deltas from `gvar`
-pub struct GlyphMetrics {
-  priv font : FontRef
-  priv glyph_count : Int32
-  priv base : HmtxMetrics?
-  priv scale : Double
-  priv coords : ArrayView[NormalizedCoord]
-  priv hvar : BytesView?
-  priv hvar_store_off : Int32
-  priv hvar_aw_map_off : Int32?
-  priv hvar_lsb_map_off : Int32?
-  priv gvar : BytesView?
-  priv gvar_axis_count : Int32
-  priv gvar_shared_tuple_count : Int32
-  priv gvar_shared_tuples_off : Int32
-  priv gvar_glyph_count : Int32
-  priv gvar_flags : Int32
-  priv gvar_data_array_off : Int32
+struct GlyphMetrics {
+  font : FontRef
+  glyph_count : Int32
+  base : HmtxMetrics?
+  scale : Double
+  coords : ArrayView[NormalizedCoord]
+  hvar : BytesView?
+  hvar_store_off : Int32
+  hvar_aw_map_off : Int32?
+  hvar_lsb_map_off : Int32?
+  gvar : BytesView?
+  gvar_axis_count : Int32
+  gvar_shared_tuple_count : Int32
+  gvar_shared_tuples_off : Int32
+  gvar_glyph_count : Int32
+  gvar_flags : Int32
+  gvar_data_array_off : Int32
 }
 
 ///|
-pub struct GlyphBounds {
-  priv x_min : Double
-  priv y_min : Double
-  priv x_max : Double
-  priv y_max : Double
+struct GlyphBounds {
+  x_min : Double
+  y_min : Double
+  x_max : Double
+  y_max : Double
 }
 
 ///|

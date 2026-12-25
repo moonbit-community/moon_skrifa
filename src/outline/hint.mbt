@@ -228,11 +228,11 @@ pub fn Target::is_vertical_lcd(self : Target) -> Bool {
 /// This follows the same high-level behavior as upstream:
 /// - The backend engine is selected at configuration time (Interpreter/Auto).
 /// - For TrueType outlines, `fpgm` + `prep` are executed during configuration.
-pub struct HintingInstance {
-  priv mut size : @moon_skrifa.Size
-  priv coords : Array[@moon_skrifa.NormalizedCoord]
-  priv mut target : Target
-  priv mut kind : HinterKind
+struct HintingInstance {
+  mut size : @moon_skrifa.Size
+  coords : Array[@moon_skrifa.NormalizedCoord]
+  mut target : Target
+  mut kind : HinterKind
 }
 
 ///|

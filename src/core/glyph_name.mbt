@@ -35,9 +35,9 @@ pub(all) enum GlyphNameSource {
 }
 
 ///|
-pub struct GlyphName {
-  priv name : String
-  priv synthesized : Bool
+struct GlyphName {
+  name : String
+  synthesized : Bool
 }
 
 ///|
@@ -487,8 +487,8 @@ priv enum GlyphNamesInner {
 }
 
 ///|
-pub struct GlyphNames {
-  priv inner : GlyphNamesInner
+struct GlyphNames {
+  inner : GlyphNamesInner
 }
 
 ///|
