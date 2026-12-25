@@ -93,8 +93,8 @@ const MAX_INLINE_COORDS : Int32 = 8
 /// Reference to an ordered sequence of normalized variation coordinates.
 ///
 /// This is a minimal port of `LocationRef` from upstream.
-pub struct LocationRef {
-  priv coords : ArrayView[NormalizedCoord]
+struct LocationRef {
+  coords : ArrayView[NormalizedCoord]
 }
 
 ///|
@@ -137,8 +137,8 @@ pub fn LocationRef::effective_coords(
 
 ///|
 /// Owned ordered sequence of normalized variation coordinates.
-pub struct Location {
-  priv coords : SmallVec[NormalizedCoord]
+struct Location {
+  coords : SmallVec[NormalizedCoord]
 }
 
 ///|

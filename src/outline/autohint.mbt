@@ -21,8 +21,8 @@
 /// instances.
 
 ///|
-pub struct GlyphStyles {
-  priv map : GlyphStyleMap
+struct GlyphStyles {
+  map : GlyphStyleMap
 }
 
 ///|

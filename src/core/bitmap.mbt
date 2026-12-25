@@ -89,15 +89,15 @@ pub(all) enum BitmapImageFormat {
 }
 
 ///|
-pub struct BitmapGlyph {
-  priv format : BitmapImageFormat
-  priv data : BytesView
-  priv ppem_x : Int32
-  priv ppem_y : Int32
-  priv origin_x : Int32
-  priv origin_y : Int32
-  priv width : Int32?
-  priv height : Int32?
+struct BitmapGlyph {
+  format : BitmapImageFormat
+  data : BytesView
+  ppem_x : Int32
+  ppem_y : Int32
+  origin_x : Int32
+  origin_y : Int32
+  width : Int32?
+  height : Int32?
 }
 
 ///|
@@ -141,21 +141,21 @@ pub fn BitmapGlyph::height(self : BitmapGlyph) -> Int32? {
 }
 
 ///|
-pub struct BitmapStrike {
-  priv format : BitmapFormat
-  priv ppem_x : Int32
-  priv ppem_y : Int32
-  priv sbix : BytesView?
-  priv sbix_strike_off : Int32
-  priv num_glyphs : Int32
-  priv bdt_loc : BytesView?
-  priv bdt_data : BytesView?
-  priv bdt_is_color : Bool
-  priv bdt_index_subtable_array_off : Int32
-  priv bdt_number_of_index_subtables : Int32
-  priv bdt_start_gid : Int32
-  priv bdt_end_gid : Int32
-  priv bdt_bit_depth : Int32
+struct BitmapStrike {
+  format : BitmapFormat
+  ppem_x : Int32
+  ppem_y : Int32
+  sbix : BytesView?
+  sbix_strike_off : Int32
+  num_glyphs : Int32
+  bdt_loc : BytesView?
+  bdt_data : BytesView?
+  bdt_is_color : Bool
+  bdt_index_subtable_array_off : Int32
+  bdt_number_of_index_subtables : Int32
+  bdt_start_gid : Int32
+  bdt_end_gid : Int32
+  bdt_bit_depth : Int32
 }
 
 ///|
@@ -204,9 +204,9 @@ priv enum BitmapStrikesKind {
 }
 
 ///|
-pub struct BitmapStrikes {
-  priv kind : BitmapStrikesKind
-  priv num_glyphs : Int32
+struct BitmapStrikes {
+  kind : BitmapStrikesKind
+  num_glyphs : Int32
 }
 
 ///|

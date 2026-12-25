@@ -112,23 +112,23 @@ pub fn ColorPaletteType::usable_with_dark_background(
 }
 
 ///|
-pub struct ColorPalettes {
-  priv cpal : BytesView?
-  priv version : Int32
-  priv num_entries : Int32
-  priv num_palettes : Int32
-  priv num_records : Int32
-  priv color_records_off : Int32
-  priv indices_off : Int32
-  priv palette_types_off : Int32?
-  priv palette_labels_off : Int32?
-  priv palette_entry_labels_off : Int32?
+struct ColorPalettes {
+  cpal : BytesView?
+  version : Int32
+  num_entries : Int32
+  num_palettes : Int32
+  num_records : Int32
+  color_records_off : Int32
+  indices_off : Int32
+  palette_types_off : Int32?
+  palette_labels_off : Int32?
+  palette_entry_labels_off : Int32?
 }
 
 ///|
-pub struct ColorPalette {
-  priv palettes : ColorPalettes
-  priv index : Int32
+struct ColorPalette {
+  palettes : ColorPalettes
+  index : Int32
 }
 
 ///|

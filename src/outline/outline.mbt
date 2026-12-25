@@ -71,9 +71,9 @@ pub fn AdjustedMetrics::default() -> AdjustedMetrics {
 }
 
 ///|
-pub struct OutlineGlyphCollection {
-  priv font : @moon_skrifa.FontRef
-  priv kind : OutlineGlyphFormat?
+struct OutlineGlyphCollection {
+  font : @moon_skrifa.FontRef
+  kind : OutlineGlyphFormat?
 }
 
 ///|
@@ -139,10 +139,10 @@ priv enum DrawInstance {
 
 ///|
 /// Options that define how a glyph outline is drawn to a pen.
-pub struct DrawSettings {
-  priv instance : DrawInstance
-  priv memory : Array[Byte]?
-  priv path_style : PathStyle
+struct DrawSettings {
+  instance : DrawInstance
+  memory : Array[Byte]?
+  path_style : PathStyle
 }
 
 ///|
@@ -234,10 +234,10 @@ pub fn DrawSettings::is_pedantic(self : DrawSettings) -> Bool {
 /// A scalable glyph outline.
 ///
 /// This can be sourced from the `glyf`, `CFF` or `CFF2` tables.
-pub struct OutlineGlyph {
-  priv font : @moon_skrifa.FontRef
-  priv glyph_id : @moon_skrifa.GlyphId
-  priv kind : OutlineGlyphFormat
+struct OutlineGlyph {
+  font : @moon_skrifa.FontRef
+  glyph_id : @moon_skrifa.GlyphId
+  kind : OutlineGlyphFormat
 }
 
 ///|

@@ -16,8 +16,8 @@
 /// OpenType tag (four ASCII bytes).
 ///
 /// Ported from `read-fonts::types::Tag` usage in `fontations/skrifa`.
-pub struct Tag {
-  priv value : UInt32
+struct Tag {
+  value : UInt32
 }
 
 ///|

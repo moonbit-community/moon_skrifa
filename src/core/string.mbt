@@ -733,9 +733,9 @@ fn string_language_id_to_bcp47(language_id : Int32) -> String? {
 ///|
 
 ///|
-pub struct LocalizedString {
-  priv language : String?
-  priv value : String
+struct LocalizedString {
+  language : String?
+  value : String
 }
 
 ///|
@@ -758,9 +758,9 @@ pub fn LocalizedString::to_string(self : LocalizedString) -> String {
 }
 
 ///|
-pub struct LocalizedStrings {
-  priv id : StringId
-  priv strings : Array[LocalizedString]
+struct LocalizedStrings {
+  id : StringId
+  strings : Array[LocalizedString]
 }
 
 ///|
