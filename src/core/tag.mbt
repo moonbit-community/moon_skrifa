@@ -74,10 +74,10 @@ pub fn Tag::from_str(s : String) -> Tag? {
   if s.length() != 4 {
     return None
   }
-  let c0 = s.code_unit_at(0).to_int()
-  let c1 = s.code_unit_at(1).to_int()
-  let c2 = s.code_unit_at(2).to_int()
-  let c3 = s.code_unit_at(3).to_int()
+  let c0 = s[0].to_int()
+  let c1 = s[1].to_int()
+  let c2 = s[2].to_int()
+  let c3 = s[3].to_int()
   Tag::from_u8s(c0, c1, c2, c3)
 }
 

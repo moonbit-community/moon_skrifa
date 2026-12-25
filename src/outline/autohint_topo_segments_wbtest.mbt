@@ -41,7 +41,7 @@ fn b64_decode(s : String) -> Bytes {
   let vals : Array[Int32] = []
   let n = s.length()
   for i in 0..<n {
-    let c = s.code_unit_at(i).to_int()
+    let c = s[i].to_int()
     if c == 61 {
       // "=" padding
       vals.push(-1)
