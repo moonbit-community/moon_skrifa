@@ -73,11 +73,11 @@ fn skip_pdf_random_tag(name : String) -> String {
   if name.length() < 8 {
     return name
   }
-  if name.code_unit_at(6).to_int() != 43 {
+  if name[6].to_int() != 43 {
     return name
   }
   for i in 0..<6 {
-    let b = name.code_unit_at(i).to_int()
+    let b = name[i].to_int()
     if b < 65 || b > 90 {
       return name
     }
